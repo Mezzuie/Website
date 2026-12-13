@@ -376,6 +376,16 @@ p {
     border: none;         
 }
 
+.filler iframe {
+    max-width: 100%;
+    width: 715px;          
+    height: 402px;         
+    display: block;       
+    margin: 20px auto;    
+    border-radius: 20px;  
+    border: none;         
+}      
+
 /* aesthetic stuff */
 
 .pink-line {
